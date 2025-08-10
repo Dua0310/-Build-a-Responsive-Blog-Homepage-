@@ -17,8 +17,7 @@ This project is designed to showcase a professional blog layout with a clean UI 
 - **HTML5**
 - **CSS3** (Flexbox & Media Queries)
 
-## 📷 Screenshots
-![Homepage Screenshot](img/deco.jpg)
+
 
 ## 🚀 How to Use
 1. Clone this repository:
